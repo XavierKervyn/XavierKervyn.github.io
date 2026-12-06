@@ -116,7 +116,7 @@ table.rows { width: 100%; border-collapse: collapse; margin: 0; }
 .rows td { padding: 0.4rem 0; vertical-align: top; }
 .rows td:first-child { width: 8.25rem; padding-right: 1rem; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
 
-.rows tr.note td { padding-top: 0; padding-bottom: 0.45rem; font-size: 0.9rem; font-style: italic; }
+.rows tr.note td { padding-top: 0; padding-bottom: 0.45rem; font-size: 0.9rem; }
 
 .rows .sub { display: block; font-size: 0.9rem; color: var(--muted); }
 .rows .sub a { color: inherit; }
