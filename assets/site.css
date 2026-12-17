@@ -10,8 +10,9 @@
 	color-scheme: light dark;
 }
 
+/* dark palette: automatic with the system setting, or forced with data-theme (set by assets/theme.js) */
 @media (prefers-color-scheme: dark) {
-	:root {
+	:root:not([data-theme="light"]) {
 		--bg: #111111;
 		--fg: #e9e9e9;
 		--muted: #9a9a9a;
@@ -19,6 +20,15 @@
 		--link: #8ab4ff;
 	}
 }
+:root[data-theme="dark"] {
+	--bg: #111111;
+	--fg: #e9e9e9;
+	--muted: #9a9a9a;
+	--line: #2c2c2c;
+	--link: #8ab4ff;
+	color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -61,6 +71,21 @@ p { margin: 0.6rem 0; }
 .nav a:first-child { margin-left: 0; }
 .nav a:hover { color: var(--fg); }
 .nav a[aria-current="page"] { color: var(--fg); text-decoration: underline; text-underline-offset: 0.35em; }
+
+.theme-toggle {
+	margin-left: 1.25rem;
+	padding: 0.2rem;
+	border: 0;
+	border-radius: 6px;
+	background: none;
+	color: var(--muted);
+	line-height: 0;
+	vertical-align: -0.28em;
+	cursor: pointer;
+}
+.theme-toggle:hover { color: var(--fg); }
+.theme-toggle:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.theme-toggle svg { display: block; width: 1.15rem; height: 1.15rem; }
 
 /* ---------- home hero ---------- */
 
